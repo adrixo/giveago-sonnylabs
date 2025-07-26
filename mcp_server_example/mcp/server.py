@@ -8,7 +8,7 @@ import os
 
 # Load environment variables from .env file in the same directory as server.py
 import pathlib
-env_path = pathlib.Path(__file__).parent / '.env'
+env_path = pathlib.Path(__file__).parent / '.env.example'
 load_dotenv(env_path)
 
 # Debug: Print environment variables to check if they're loaded
