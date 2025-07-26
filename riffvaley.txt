@@ -1,0 +1,142 @@
+{
+  "url": "https://riffvalley.es/",
+  "prompt": "Extract all metal music festivals, album reviews, and band interviews from this Spanish metal music website. Focus on gathering information about upcoming concerts, recent album releases, and festival experiences.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "festivals": {
+        "type": "array",
+        "description": "List of metal music festivals mentioned on the website",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name of the festival"
+            },
+            "location": {
+              "type": "string",
+              "description": "Location of the festival"
+            },
+            "date": {
+              "type": "string",
+              "description": "Date or time period of the festival"
+            },
+            "description": {
+              "type": "string",
+              "description": "Brief description of the festival"
+            }
+          },
+          "required": [
+            "name",
+            "location",
+            "date",
+            "description"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "album_reviews": {
+        "type": "array",
+        "description": "List of album reviews with ratings",
+        "items": {
+          "type": "object",
+          "properties": {
+            "artist": {
+              "type": "string",
+              "description": "Name of the artist/band"
+            },
+            "album": {
+              "type": "string",
+              "description": "Name of the album"
+            },
+            "rating": {
+              "type": "string",
+              "description": "Rating given to the album"
+            },
+            "reviewer": {
+              "type": "string",
+              "description": "Name of the reviewer"
+            }
+          },
+          "required": [
+            "artist",
+            "album",
+            "rating",
+            "reviewer"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "interviews": {
+        "type": "array",
+        "description": "List of band interviews",
+        "items": {
+          "type": "object",
+          "properties": {
+            "band": {
+              "type": "string",
+              "description": "Name of the band interviewed"
+            },
+            "title": {
+              "type": "string",
+              "description": "Title of the interview"
+            },
+            "date": {
+              "type": "string",
+              "description": "Date of the interview if available"
+            }
+          },
+          "required": [
+            "band",
+            "title"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "concerts": {
+        "type": "array",
+        "description": "List of upcoming or recent concerts",
+        "items": {
+          "type": "object",
+          "properties": {
+            "artist": {
+              "type": "string",
+              "description": "Name of the performing artist/band"
+            },
+            "venue": {
+              "type": "string",
+              "description": "Venue or location"
+            },
+            "date": {
+              "type": "string",
+              "description": "Date of the concert"
+            },
+            "city": {
+              "type": "string",
+              "description": "City where the concert takes place"
+            }
+          },
+          "required": [
+            "artist",
+            "venue",
+            "date",
+            "city"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "festivals",
+      "album_reviews",
+      "interviews",
+      "concerts"
+    ],
+    "additionalProperties": false
+  },
+  "options": {
+    "deep": true,
+    "maxPages": 3
+  }
+}
