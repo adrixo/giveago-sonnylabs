@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+mcp/client.py
+mcp/server.py
+mcp_server_example.egg-info/PKG-INFO
+mcp_server_example.egg-info/SOURCES.txt
+mcp_server_example.egg-info/dependency_links.txt
+mcp_server_example.egg-info/requires.txt
+mcp_server_example.egg-info/top_level.txt
